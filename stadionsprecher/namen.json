@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "voices": [
+    {
+      "name": "",
+      "file": "welcome.mp3",
+      "sha256": "96899c02dc2ce4345ee7b12cd0f81872d0e615ca38a86f10a18302c2f9bc6c92"
+    },
+    {
+      "name": "ZHEKA",
+      "file": "zheka.mp3",
+      "sha256": "6431daa37bb0bad6a16f9a2f26a8cee3628678ca0aec13e73e965e2b64c4fa21"
+    },
+    {
+      "name": "Mira",
+      "file": "mira.mp3",
+      "sha256": "6fadce953711db4b2cf6fa592f8836c1098b614394a418a806e5be2f193b38c7"
+    }
+  ]
+}
