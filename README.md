@@ -1,4 +1,4 @@
-# TRIPLE RAVE LIVE · 0.9.9
+# TRIPLE RAVE LIVE · 0.9.10
 
 Signierte Updates für bestehende Installationen der Chrome-Erweiterung unter Windows. Das Update erscheint vor dem Spiel in Autodarts Play. Klicke dort auf **Jetzt aktualisieren**.
 
