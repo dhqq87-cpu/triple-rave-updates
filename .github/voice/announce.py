@@ -95,17 +95,20 @@ def render(raw, guest):
         raise ValueError("Bad duration")
     tempo = max(.82, min(1.42, duration/1.94))
     fx = (
-        f"[0:a]highpass=f=78,atempo={tempo:.4f},volume={23000/peak:.5f},"
+        f"highpass=f=78,atempo={tempo:.4f},volume={23000/peak:.5f},"
         "acompressor=threshold=0.15:ratio=2:attack=4:release=100:makeup=1.6,"
-        "aecho=0.85:0.87:44|79|114|206|310:0.17|0.13|0.10|0.065|0.045,"
-        "adelay=2900:all=1,apad,atrim=duration=5.5,afade=t=out:st=5.12:d=0.38[call];"
-        "[1:a]volume=0.56[room];"
-        "[room][call]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89:level=0:latency=1[out]"
+        "aecho=0.85:0.87:44|79|114|206|310:0.17|0.13|0.10|0.065|0.045"
     )
+    solo = subprocess.run([get_ffmpeg_exe(),"-nostdin","-v","error","-f","s16le","-ar","24000","-ac","1",
+        "-i","pipe:0","-af",fx,"-ar","24000","-ac","1","-f","s16le","pipe:1"],
+        input=raw[2*start:2*end],capture_output=True,timeout=12,check=True).stdout
+    track = (bytes(2900*48)+solo+bytes(5500*48))[:5500*48]
+    mix = ("[0:a]afade=t=out:st=5.12:d=0.38[call];[1:a]volume=0.56[room];"
+           "[room][call]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89:level=0:latency=1[out]")
     result = subprocess.run([get_ffmpeg_exe(),"-nostdin","-v","error","-f","s16le","-ar","24000","-ac","1",
-        "-i","pipe:0","-i",str(guest),"-filter_complex",fx,"-map","[out]","-ar","48000","-ac","2",
+        "-i","pipe:0","-i",str(guest),"-filter_complex",mix,"-map","[out]","-ar","48000","-ac","2",
         "-c:a","libmp3lame","-b:a","128k","-f","mp3","pipe:1"],
-        input=raw[2*start:2*end],capture_output=True,timeout=12,check=True)
+        input=track,capture_output=True,timeout=12,check=True)
     if not 80000 < len(result.stdout) < 100000:
         raise ValueError("Invalid output length")
     return result.stdout
