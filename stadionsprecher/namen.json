@@ -7,14 +7,94 @@
       "sha256": "96899c02dc2ce4345ee7b12cd0f81872d0e615ca38a86f10a18302c2f9bc6c92"
     },
     {
-      "name": "ZHEKA",
-      "file": "zheka.mp3",
-      "sha256": "6431daa37bb0bad6a16f9a2f26a8cee3628678ca0aec13e73e965e2b64c4fa21"
+      "name": "Egger",
+      "file": "egger.mp3",
+      "sha256": "fbf09e86ceaa7081ebd2b9112dc451394f5ea9970adbe6843bc3e94a71c729d3"
     },
     {
       "name": "Mira",
       "file": "mira.mp3",
       "sha256": "6fadce953711db4b2cf6fa592f8836c1098b614394a418a806e5be2f193b38c7"
+    },
+    {
+      "name": "Christina",
+      "file": "christina.mp3",
+      "sha256": "d9c5f874a3d72ecc73620eae089f94c7ead4b7c6bed30a91da32a1ef1312c275"
+    },
+    {
+      "name": "Mausi",
+      "file": "mausi.mp3",
+      "sha256": "028506e319279489ea8505cf3777589faa0bb83c5b718aa565a96bbcd60e9451"
+    },
+    {
+      "name": "Kevin",
+      "file": "kevin.mp3",
+      "sha256": "8fbe35c371f8c562811f643e64cc9ea6c733ebea7f14940b437b82e59d43d2d7"
+    },
+    {
+      "name": "Aylin",
+      "file": "aylin.mp3",
+      "sha256": "3a0337eb4951c8774df77a89b38dbaaa3c2bb8565bdc8e82b9d6ef749c622786"
+    },
+    {
+      "name": "Monika",
+      "file": "monika.mp3",
+      "sha256": "14b58f8e9e0f36aece52c46dfa2e846ff4fc3b837d40707d40e9bad91baff54f"
+    },
+    {
+      "name": "Jana",
+      "file": "jana.mp3",
+      "sha256": "fe9f43abddb3bbe3cb7a86ddc5c615eafecc5916ea35374342cc010b3c8038e3"
+    },
+    {
+      "name": "Eugen",
+      "file": "eugen.mp3",
+      "sha256": "65e74b1cbb6e0399e19a0475578c30894324ffb7f3d20314665c57e03738b618"
+    },
+    {
+      "name": "Luca1899",
+      "file": "luca1899.mp3",
+      "sha256": "859e9939ee83de6824ada241ca3be1423606a872158a77d8b70fd904880155c9"
+    },
+    {
+      "name": "ZHEKA",
+      "file": "zheka.mp3",
+      "sha256": "6431daa37bb0bad6a16f9a2f26a8cee3628678ca0aec13e73e965e2b64c4fa21"
+    },
+    {
+      "name": "Slawa",
+      "file": "slawa.mp3",
+      "sha256": "11724860a6011fc1e47cff6ed98ccc329c9c0c91b93510ef3a92e97f8c72798a"
+    },
+    {
+      "name": "Elena",
+      "file": "elena.mp3",
+      "sha256": "849b54f32e2178ec50b3e028b1c34b8f87ca379e58305f788535514548fcb7d3"
+    },
+    {
+      "name": "Holger",
+      "file": "holger.mp3",
+      "sha256": "4dc1f34b8f47b6e5c69c62408a2a2d9859d64c2986a06b62746ce15113029bf8"
+    },
+    {
+      "name": "Denise",
+      "file": "denise.mp3",
+      "sha256": "0e24bd4e28aae0fac42b2912426298a762ae84fae16076a72d564e5b94e8bc94"
+    },
+    {
+      "name": "Sky",
+      "file": "sky.mp3",
+      "sha256": "8e422146fc7c446a4bb47612edc26b3aece8a38e20c1a5f88f2f2e79f22a4cc8"
+    },
+    {
+      "name": "Stacy",
+      "file": "stacy.mp3",
+      "sha256": "7bbe136ba6a902835a634ef947f18fbad66ad3f560e1a61e55d830798db93310"
+    },
+    {
+      "name": "Dieter",
+      "file": "dieter.mp3",
+      "sha256": "3108f2bee265fb7602fa0e095e2957f024267b936c58a2fb3f24ebe9dc8fc809"
     }
   ]
 }
