@@ -1,4 +1,4 @@
-# TRIPLE RAVE LIVE · 0.9.31
+# TRIPLE RAVE LIVE · 0.9.32
 
 Programmupdate für eine vorhandene Vollversion unter Windows mit Chrome. Beende das Match und schließe LIVE. Behalte die Erweiterung und dein Chrome-Profil.
 
