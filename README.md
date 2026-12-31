@@ -1,7 +1,19 @@
-# TRIPLE RAVE LIVE · 0.9.29
+# TRIPLE RAVE LIVE · 0.9.30
 
-Signierte Updates für bestehende Installationen der Chrome-Erweiterung unter Windows. Beende das Match und schließe LIVE. Mit dem Windows-Helfer ab 0.9.26 kannst du in der Play-Lobby **Jetzt aktualisieren** wählen.
+Programmupdate für eine vorhandene Vollversion unter Windows mit Chrome. Beende das Match und schließe LIVE. Behalte die Erweiterung und dein Chrome-Profil.
 
-Bei einer älteren Installation wie 0.9.17 öffne einmal den [aktuellen Windows-Helfer](https://github.com/dhqq87-cpu/triple-rave-updates/releases/latest/download/TRIPLE-RAVE-Update.exe). Er aktualisiert die vorhandene Vollversion und ermöglicht das direkte Speichern von MP4-Dateien. Behalte deine Erweiterung und dein Chrome-Profil.
+## Bei 0.9.17 oder älterem Windows-Helfer
 
-Das ZIP ist keine vollständige Installation. Es enthält weder Musik noch Sounddateien oder Benutzerprofile. Die Erweiterung prüft die Signatur vor der Installation über das lokale Windows-Programm.
+1. [Windows-Updater von GitHub herunterladen](https://github.com/dhqq87-cpu/triple-rave-updates/releases/latest/download/TRIPLE-RAVE-Update.exe).
+2. **TRIPLE-RAVE-Update.exe** einmal im bisherigen Windows-Konto öffnen und die Aktualisierung bestätigen. Dieses Programm braucht die vorhandene Vollversion mit Musik und Sounds.
+3. In der Play-Lobby unter **/// → Updates** die Version prüfen. Künftige kompatible Updates werden dort automatisch angeboten.
+
+Der alte Helfer erwartet 32 Dateien und lehnt die 38 Dateien mit den Highlight-Funktionen ab. Ein erneuter Versuch im alten Menü ändert das nicht.
+
+## Mit Windows-Helfer ab 0.9.26
+
+In der Play-Lobby **Jetzt aktualisieren** wählen. Wenn der Hinweis fehlt, **/// → Updates → Jetzt prüfen** öffnen.
+
+## Neuer PC
+
+Zum Einrichten wird das private Vollsetup benötigt. Die EXE auf GitHub ist der Windows-Updater. Das signierte Programmupdate enthält keine Musik, Sounddateien oder Benutzerprofile. Das ZIP wird vom Updater geprüft und installiert.
