@@ -1,4 +1,4 @@
-# TRIPLE RAVE LIVE · 0.9.28
+# TRIPLE RAVE LIVE · 0.9.29
 
 Signierte Updates für bestehende Installationen der Chrome-Erweiterung unter Windows. Beende das Match und schließe LIVE. Mit dem Windows-Helfer ab 0.9.26 kannst du in der Play-Lobby **Jetzt aktualisieren** wählen.
 
