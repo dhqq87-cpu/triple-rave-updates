@@ -1,4 +1,4 @@
-# TRIPLE RAVE LIVE · 0.9.30
+# TRIPLE RAVE LIVE · 0.9.31
 
 Programmupdate für eine vorhandene Vollversion unter Windows mit Chrome. Beende das Match und schließe LIVE. Behalte die Erweiterung und dein Chrome-Profil.
 
@@ -12,7 +12,7 @@ Der alte Helfer erwartet 32 Dateien und lehnt die 38 Dateien mit den Highlight-F
 
 ## Mit Windows-Helfer ab 0.9.26
 
-In der Play-Lobby **Jetzt aktualisieren** wählen. Wenn der Hinweis fehlt, **/// → Updates → Jetzt prüfen** öffnen.
+In Play **Jetzt aktualisieren** wählen. Ab aktiver Version 0.9.31 lädt eine unveränderte Lobby nach bestätigter Installation automatisch neu. Beim ersten Umstieg aus einer älteren Version kann Chrome in einer geöffneten Lobby noch nachfragen. Wenn der Hinweis fehlt, **/// → Updates → Jetzt prüfen** öffnen.
 
 ## Neuer PC
 
